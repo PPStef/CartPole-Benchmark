@@ -106,6 +106,7 @@ BODY
   \end{tabular}
 \end{table*}
 """.replace("HEAD1", head1).replace("HEAD2", head2).replace("BODY", body).replace("COLSPEC", "c" * len(COLS))
+    os.makedirs(os.path.join(ROOT, "paper"), exist_ok=True)
     open(os.path.join(ROOT, "paper", "tab_main.tex"), "w").write(tex)
 
 
@@ -179,6 +180,7 @@ BODY
   \end{tabular}
 \end{table*}
 """.replace("BODY", body)
+    os.makedirs(os.path.join(ROOT, "paper"), exist_ok=True)
     open(os.path.join(ROOT, "paper", "tab_stress.tex"), "w").write(tex)
 
 
