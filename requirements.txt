@@ -1,0 +1,9 @@
+# Versions used to produce the results in results/multiseed.json.
+# DQN and PPO results are reproducible run-to-run only with these exact
+# library versions on CPU (torch.set_num_threads(1) is set in train_seeds.py).
+gymnasium==1.3.0
+stable-baselines3==2.9.0
+torch==2.15.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
